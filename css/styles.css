@@ -164,6 +164,7 @@ ul {
   color: #dbd7d0;
   line-height: 1.5;
   letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 .hero-text-under-title {
   color: #a19e98;
