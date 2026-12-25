@@ -385,6 +385,7 @@ ul {
 }
 .mail-text {
   font-family: "JetBrains Mono", sans-serif;
+  font-style: normal;
   font-weight: 700;
   letter-spacing: 0.14em;
   color: #dbd7d0;
