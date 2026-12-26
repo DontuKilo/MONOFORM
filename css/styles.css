@@ -319,6 +319,9 @@ ul {
     ),
     url(../images/background-image-2.jpg);
   background-color: #0b0b0d;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 .section-subtitle {
   text-align: center;
