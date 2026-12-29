@@ -44,7 +44,7 @@ ul {
   justify-content: center;
   background-color: #141416;
   border: 1px solid rgba(244, 241, 234, 0.14);
-  gap: 16px;
+  gap: 12px;
 }
 .thanks-section {
   min-height: 100vh;

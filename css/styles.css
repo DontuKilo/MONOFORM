@@ -669,17 +669,19 @@ ul {
   opacity: 1;
 }
 .send-button {
-  font-family: "Jetbrains Mono", sans-serif;
-  padding: 16px 24px;
+  padding: 12px 46px;
+  font-weight: 600;
   border-radius: 12px;
   border: none;
   color: #0d0d0f;
-  background-color: #d4b483;
-  border: 1px solid #d4b483;
+  background-color: #d4a373;
+  border: 1px solid #d4a373;
   display: flex;
   margin: 0 auto;
   margin-top: 32px;
   font-size: 18px;
+  line-height: 1.5;
+  letter-spacing: 0.05em;
   cursor: pointer;
   box-shadow:
     0 4px 12px rgba(0, 0, 0, 0.18),
@@ -690,7 +692,7 @@ ul {
 }
 .send-button:hover,
 .send-button:focus-visible {
-  background-color: #e0c394;
+  background-color: #e2b68a;
   color: #0d0d0f;
 }
 .checkbox:focus-visible + .label-checkbox .custom-checkbox {
