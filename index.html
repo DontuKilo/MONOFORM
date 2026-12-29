@@ -240,6 +240,7 @@
                 href="https://www.instagram.com/?hl=ru"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="instagram"
               >
                 <svg width="24" height="24">
                   <use href="./images/icons.svg#instagram"></use>
@@ -252,6 +253,7 @@
                 href="https://www.behance.net/"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="behance"
               >
                 <svg width="24" height="24">
                   <use href="./images/icons.svg#behance"></use>
@@ -264,6 +266,7 @@
                 href="https://web.telegram.org/k/"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="telegram"
               >
                 <svg width="24" height="24">
                   <use href="./images/icons.svg#telegram"></use>
@@ -275,6 +278,7 @@
                 class="icon-border"
                 href="./files/monoform-catalog.pdf"
                 download="Monochrome-Catalog"
+                aria-label="pdf-file"
               >
                 <svg width="24" height="24">
                   <use href="./images/icons.svg#pdf"></use>
@@ -286,12 +290,13 @@
       </div>
     </footer>
     <div id="private-viewing" class="modal" popover>
-      <img class="modal-bg" src="./images/form-bg.png" width="560" />
+      <img class="modal-bg" src="./images/form-bg.png" width="560" alt="" />
       <button
         class="close-button"
         type="button"
         popovertarget="private-viewing"
         popovertargetaction="hide"
+        aria-label="Close"
       >
         <svg width="12" height="12">
           <use href="./images/icons.svg#close"></use>
@@ -343,7 +348,12 @@
             </svg>
           </div>
           <label class="label-text" for="inquiry-type">Inquiry Type</label>
-          <select class="input-text select-padds" id="inquiry-type" required>
+          <select
+            class="input-text select-padds"
+            id="inquiry-type"
+            name="inquiry-type"
+            required
+          >
             <option value="bespoke-furniture">Bespoke Furniture</option>
             <option value="interior-architecture" selected>
               Interior Architecture
@@ -355,6 +365,7 @@
             class="input-text textarea-padds"
             id="comment"
             placeholder="Your comment here"
+            name="comment"
           ></textarea>
           <input
             class="checkbox"

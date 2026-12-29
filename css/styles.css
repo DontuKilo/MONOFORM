@@ -496,7 +496,9 @@ ul {
 .modal:popover-open::backdrop {
   opacity: 1;
 }
-
+.modal:not(:popover-open) {
+  display: none;
+}
 .modal {
   display: flex;
   flex-direction: column;
@@ -607,7 +609,6 @@ ul {
   line-height: 1.15;
   background-color: #16161a;
   border-radius: 10px;
-  outline: none;
   border: 1px solid rgba(244, 241, 234, 0.14);
   transition:
     border-color 250ms ease-in-out,
@@ -706,7 +707,6 @@ ul {
   padding: 12px 46px;
   font-weight: 600;
   border-radius: 12px;
-  border: none;
   color: #0d0d0f;
   background-color: #d4a373;
   border: 1px solid #d4a373;
