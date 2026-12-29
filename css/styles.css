@@ -1,6 +1,9 @@
 html {
   scrollbar-gutter: stable;
 }
+html:has(.modal:popover-open) {
+  overflow: hidden;
+}
 h1,
 h2,
 h3,
@@ -20,7 +23,6 @@ body {
   color: #aca9a3;
 }
 body:has(.modal:popover-open) {
-  overflow: hidden;
   pointer-events: none;
 }
 ul,
@@ -485,13 +487,19 @@ ul {
 .modal::backdrop {
   background-color: rgba(10, 10, 11, 0.8);
   backdrop-filter: blur(8px);
+  opacity: 0;
+  transition:
+    opacity 0.3s ease,
+    display 0.3s allow-discrete,
+    overlay 0.3s allow-discrete;
 }
-.modal:popover-open {
+.modal:popover-open::backdrop {
+  opacity: 1;
+}
+
+.modal {
   display: flex;
   flex-direction: column;
-  pointer-events: auto;
-}
-.modal {
   width: 480px;
   height: fit-content;
   max-height: 90vh;
@@ -504,6 +512,29 @@ ul {
     0 1px 3px rgba(0, 0, 0, 0.24);
   border-radius: 8px;
   position: fixed;
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 250ms ease-in-out,
+    transform 250ms ease-in-out,
+    display 250ms allow-discrete,
+    overlay 250ms allow-discrete;
+}
+@starting-style {
+  .modal:popover-open {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+@starting-style {
+  .modal:popover-open::backdrop {
+    opacity: 0;
+  }
+}
+.modal:popover-open {
+  pointer-events: auto;
+  opacity: 1;
+  transform: translateY(0);
 }
 .modal-bg {
   position: absolute;
